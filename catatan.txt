@@ -1,0 +1,2 @@
+u[date 1
+menambahkan analisis spasial pada praktikum GIS
